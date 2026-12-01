@@ -1,0 +1,6 @@
+.env
+/vendor/
+/storage/logs/*
+/storage/tickets/*
+/storage/backups/*
+*.log
